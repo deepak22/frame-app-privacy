@@ -1,18 +1,40 @@
-# Flailwick privacy policy
-Last updated: 27 December 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flailwick privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 40rem; margin: 0 auto; padding: 1.5rem; }
+  h1 { line-height: 1.2; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  a { overflow-wrap: anywhere; }
+  @media (prefers-color-scheme: dark) { body { background: #130f26; color: #fff3dc; } a { color: #ffb27a; } }
+</style>
+</head>
+<body>
+<h1>Flailwick privacy policy</h1>
+<p>Last updated: 27 December 2026</p>
+<p>Flailwick does not ask you to sign in and the developer does not collect your name, email or contacts.</p>
 
-Flailwick does not ask you to sign in and the developer does not collect your name, email or contacts.
+<h2>Saved game</h2>
+<p>Your progress and settings are stored on your device. If Android backup is on, Android may include them in your
+Google account backup. Uninstalling the app removes them from the device.</p>
 
-**Saved game.** Your progress and settings are stored on your device. If Android backup is on, Android may include
-them in your Google account backup. Uninstalling the app removes them from the device.
+<h2>Advertising</h2>
+<p>The game shows ads using Google AdMob. Google may collect your advertising ID, IP address (which gives an
+approximate location), how you interact with ads and the app, and diagnostic information, to show and measure ads
+and prevent fraud. See
+<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 
-**Advertising.** The game shows ads using Google AdMob. Google may collect your advertising ID, IP address (which
-gives an approximate location), how you interact with ads and the app, and diagnostic information, to show and
-measure ads and prevent fraud. See https://policies.google.com/technologies/partner-sites
+<h2>Your choices</h2>
+<p>Where the law requires it, you are asked for consent before ads load, and you can change your answer under
+Settings → Privacy choices. You can also reset or delete your advertising ID in Android settings.</p>
 
-**Your choices.** Where the law requires it, you are asked for consent before ads load, and you can change your
-answer under Settings → Privacy choices. You can also reset or delete your advertising ID in Android settings.
+<h2>Children</h2>
+<p>The game is not directed at children under 13.</p>
 
-**Children.** The game is not directed at children under 13.
-
-**Contact:** [newideaapps@gmail.com]
+<h2>Contact</h2>
+<p><a href="mailto:newideaapps@gmail.com">newideaapps@gmail.com</a></p>
+</body>
+</html>
